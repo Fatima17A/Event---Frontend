@@ -1,6 +1,6 @@
 import React, { Fragment } from "react";
 import { useSelector } from "react-redux";
-import { Link , Navigate } from "react-router-dom";
+import { Link  } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Loader from "../Loader/Loader";
 import "./Profile.css";

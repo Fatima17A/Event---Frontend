@@ -5,7 +5,7 @@ import Loader from "../Loader/Loader";
 
 export default function ProtectedRoute({ children, isAdmin = false }) {
   const { isAuthenticated, loading, user } = useSelector((state) => state.user);
-  const location = useLocation();
+
 
  
 
